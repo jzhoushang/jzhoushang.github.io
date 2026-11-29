@@ -128,7 +128,8 @@ input {
     width: 100%;
     z-index: 10;
     color: var(--primary);
-    font-family: 'Roboto', sans-serif;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
 }
 
 .bugbo-input input::placeholder {
